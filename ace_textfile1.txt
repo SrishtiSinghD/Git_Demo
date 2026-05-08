@@ -1,0 +1,3 @@
+Hello!
+Welcome to the ACE Training Program
+These are some changes made post adding to staging area
